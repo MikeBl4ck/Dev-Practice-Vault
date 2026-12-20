@@ -5,8 +5,15 @@ body {
     display: flex;
     flex-direction: column;
     align-items: center;
-    padding-bottom: 30px;
     padding-top: 30px;
+}
+
+.page {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-bottom: 30px;
+    padding-top: 10px;
 }
 
 
@@ -65,7 +72,8 @@ button p,
     border-radius: 10px;
     display: flex;
     flex-direction: column;
-    padding-bottom: -10px;
+    padding-bottom: 10px;
+    padding-top: 10px;
 }
 
 .restaurant h1 {
@@ -106,9 +114,9 @@ button p,
 .restaurant h2 {
     color: #441400;
     font-family: Oswald, sans-serif;
-    font-weight: 1000;
+    font-weight: 700;
     font-size: 40px;
-    margin-top: -13px;
+    margin-top: 10px;
 }
 
 .restaurant a {
@@ -137,6 +145,9 @@ button p,
 }
 
 .header {
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center;
 }
 
 .header svg,
@@ -149,7 +160,6 @@ button p,
     font-weight: 700;
     font-size: 26px;
     letter-spacing: .3px;
-    margin-right: 160px;
 }
 
 .team-icon-svg {
@@ -181,7 +191,7 @@ button p,
 }
 
 hr {
-    width: 380px;
+    width: 100%;
     color: white;
     border: none;
     margin-top: -1px;
