@@ -1,7 +1,37 @@
 @import url('https://googleapis.com');
 
+/*Color Control Dock*/
+:root {
+--bg-page:#e5e5ea;
+--btn-text:white;
+--plus-sign: white;
+--vstr-btn: #0391FF;
+--deliv-btn: #AA8FF4;
+--restnt-bg: #FFFFFF;
+--restnt-h1:#A8241C;
+--joinnow-btn:#441400;
+--joinnowtxt:white;
+--signin-btn:#FFFFFF;
+--signintxt:#441400;
+--restnt-h2:#441400;
+--restntlnk:#A8642B;
+--squadbg:#1C1C1E;
+--squadh1:#FCFCFC;
+--teamiconsvg:#FCFCFC;
+--squad-x-and-p:#8E8E90;
+--hrborder:white;
+--getstarted:#048FFF;
+}
+
+
+
+
+
+
+/*Project Background*/
+
 body {
-    background-color: darkgrey;
+    background-color: var(--bg-page);
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -36,10 +66,11 @@ button {
 }
 
 button p {
-    color: white;
+    color: var(--btn-text);
     font-weight: 600;
     letter-spacing: .5px;
 }
+
 
 button p,
 .squad-card {
@@ -47,17 +78,17 @@ button p,
 }
 
 .plus-sign-svg {
-    color: white;
+    color: var(--plus-sign);
     margin-right: 9px;
     stroke-width: 3;
 }
 
 #visitor {
-    background-color: #0391FF;
+    background-color: var(--vstr-btn);
 }
 
 #delivery {
-    background-color: #AA8FF4;
+    background-color: var(--deliv-btn);
 }
 
 
@@ -65,7 +96,7 @@ button p,
 
 .restaurant {
     margin: 20px;
-    background-color: #FFFFFF;
+    background-color: var(--restnt-bg);
     min-width: 500px;
     min-height: 370px;
     text-align: center;
@@ -77,7 +108,7 @@ button p,
 }
 
 .restaurant h1 {
-    color: #A8241C;
+    color: var(--restnt-h1);
     font-family: Nunito, sans-serif;
     font-size: 18px;
     letter-spacing: 2px;
@@ -99,20 +130,21 @@ button p,
     font-family: Nunito, sans-serif;
 }
 
+
 #join {
-    background-color: #441400;
-    color: white;
+    background-color: var(--joinnow-btn);
+    color: var(--joinnowtxt);
     }
 
 #sign-in {
-    background-color: #FFFFFF;
-    color: #441400;
+    background-color: var(--signin-btn);
+    color: var(--signintxt);
     margin-bottom: 35px;
     outline: solid;    
 }
 
 .restaurant h2 {
-    color: #441400;
+    color: var(--restnt-h2);
     font-family: Oswald, sans-serif;
     font-weight: 700;
     font-size: 40px;
@@ -122,7 +154,7 @@ button p,
 .restaurant a {
     text-decoration: none;
     font-family: Nunito, sans-serif;
-    color: #A8642B;
+    color: var(--restntlnk);
     font-weight: 500;
     letter-spacing: 1px;
     margin-bottom: 2px;
@@ -132,7 +164,7 @@ button p,
 /*Squad Card*/
 
 .squad-card {
-    background-color: #1C1C1E;
+    background-color: var(--squadbg);
     display: flex;
     padding: 30px;
     border-radius: 40px;
@@ -156,14 +188,14 @@ button p,
 }
 
 .squad-card .right-section div div h1 {
-    color: #FCFCFC;
+    color: var(--squadh1);
     font-weight: 700;
     font-size: 26px;
     letter-spacing: .3px;
 }
 
 .team-icon-svg {
-    color: #FCFCFC;
+    color: var(--teamiconsvg);
     height: 40px;
     width: 40px;
     stroke-width: 2.3;
@@ -182,7 +214,7 @@ button p,
 
 .squad-card .right-section div div,
 .squad-card .right-section div {
-    color: #8E8E90;
+    color: var(--squad-x-and-p);
 }
 
 #card-text {
@@ -192,16 +224,15 @@ button p,
 
 hr {
     width: 100%;
-    color: white;
     border: none;
     margin-top: -1px;
     margin-left: -2px;
-    border-top: 1px solid white;
+    border-top: 1px solid var(--hrborder);
     transform: scaleY(0.5);
 }
 
 #start {
-    color: #048FFF;
+    color: var(--getstarted);
     text-decoration: none;
     font-size: 20px;
     margin-top: 5px;

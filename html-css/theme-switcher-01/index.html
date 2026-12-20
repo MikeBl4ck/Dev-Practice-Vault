@@ -2,62 +2,56 @@
 
 <html lang="en">
 
-<head>
-    <meta charset="UTF-8">
-    <link rel="stylesheet" href="./style.css">
-</head>
+    <head>
+        <meta charset="UTF-8">
+        <link rel="stylesheet" href="./style.css">
+    </head>
 
 
+    <body>
+        <input type="checkbox" id="theme-toggle">
+        <label for="theme-toggle" class="toggle-btn">Switch Theme</label>
 
-<body>
+        <main class="page">
+            <!--Card One-->
+                <button id="visitor" class="standalone">
+                    <svg class="plus-sign-svg" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus preview-icon"><path d="M5 12h14"/><path d="M12 5v14"/></svg>
+                    <p>Visitor Pass</p>
+                </button>
 
-    <input type="checkbox" id="theme-toggle">
-    <label for="theme-toggle" class="toggle-btn">Switch Theme</label>
+            <!--Card Two-->
+            <button id="delivery" class="standalone">
+                    <svg class="plus-sign-svg" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus preview-icon"><path d="M5 12h14"/><path d="M12 5v14"/></svg>
+                    <p>Delivery Pass</p>
+                </button>
 
-    <main class="page">
-<!--Card One-->
-    <button id="visitor" class="standalone">
-        <svg class="plus-sign-svg" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus preview-icon"><path d="M5 12h14"/><path d="M12 5v14"/></svg>
-        <p>Visitor Pass</p>
-    </button>
-
-
-<!--Card Two-->
- <button id="delivery" class="standalone">
-        <svg class="plus-sign-svg" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus preview-icon"><path d="M5 12h14"/><path d="M12 5v14"/></svg>
-        <p>Delivery Pass</p>
-    </button>
-
-
-<!--Card Three-->
-<div class="restaurant">
-    <h1>RESTAURANT REWARDS</h1>
-    <h2>EAT. DRINK.<br>GET REWARDS.</h2>
-    <button id="join">JOIN NOW</button>
-    <button id="sign-in">SIGN IN</button>
-    <a href="#">HOW REWARDS WORKS</a>
-</div>
-
-
-<!--Card Four-->
-<div class="squad-card">
-    <div class="left-section">
-        <svg class="team-icon-svg" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-user-round-group preview-icon"><path d="M17 21a5 5 0 0 0-10 0"/><path d="M22 10.5a3.5 3.5 0 0 0-5.507-2.868"/><path d="M7.507 7.632A3.5 3.5 0 0 0 2 10.5"/><circle cx="12" cy="13" r="3"/><circle cx="18.5" cy="4.5" r="2.5"/><circle cx="5.5" cy="4.5" r="2.5"/></svg>
-    </div>
-    <div class="right-section">
-        <div class="top-section">
-            <div class ="header">
-                <h1>Squad Up Faster</h1>
-                <svg class="x-svg" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x preview-icon"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+            <!--Card Three-->
+            <div class="restaurant">
+                <h1>RESTAURANT REWARDS</h1>
+                <h2>EAT. DRINK.<br>GET REWARDS.</h2>
+                <button id="join">JOIN NOW</button>
+                <button id="sign-in">SIGN IN</button>
+                <a href="#">HOW REWARDS WORKS</a>
             </div>
-            <p id="card-text">Drop an instant lobby invite to your party so everyone can jump into the match without typing out room codes.</p>
-        </div>
-        <hr>
-        <a id="start" href="#">Get Started</a>
-    </div>
-</div>
-</main>
 
-</body>
-
+            <!--Card Four-->
+            <div class="squad-card">
+                <div class="left-section">
+                    <svg class="team-icon-svg" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-user-round-group preview-icon"><path d="M17 21a5 5 0 0 0-10 0"/><path d="M22 10.5a3.5 3.5 0 0 0-5.507-2.868"/><path d="M7.507 7.632A3.5 3.5 0 0 0 2 10.5"/><circle cx="12" cy="13" r="3"/><circle cx="18.5" cy="4.5" r="2.5"/><circle cx="5.5" cy="4.5" r="2.5"/></svg>
+                </div>
+                <div class="right-section">
+                    <div class="top-section">
+                        <div class ="header">
+                            <h1>Squad Up Faster</h1>
+                            <svg class="x-svg" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x preview-icon"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+                        </div>
+                        <p id="card-text">Drop an instant lobby invite to your party so everyone can jump into the match without typing out room codes.</p>
+                    </div>
+                    <hr>
+                    <a id="start" href="#">Get Started</a>
+                </div>
+            </div>
+        </main>
+    </body>
+    
 </html>
