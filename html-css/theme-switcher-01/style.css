@@ -1,0 +1,199 @@
+@import url('https://googleapis.com');
+
+body {
+    background-color: darkgrey;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-bottom: 30px;
+    padding-top: 30px;
+}
+
+
+/*Visitor and Delivery Pass Buttons*/
+button {
+    display: block;
+}
+
+.standalone {
+    border-radius: 25px;
+    border: 0px;
+    margin: 10px;
+    display: flex;
+    width: 350px;
+    font-size: 20px;
+    height: 50px;
+    align-items: center;
+    justify-content: center;
+    
+}
+
+button p {
+    color: white;
+    font-weight: 600;
+    letter-spacing: .5px;
+}
+
+button p,
+.squad-card {
+    font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+.plus-sign-svg {
+    color: white;
+    margin-right: 9px;
+    stroke-width: 3;
+}
+
+#visitor {
+    background-color: #0391FF;
+}
+
+#delivery {
+    background-color: #AA8FF4;
+}
+
+
+/*Restaurant Card*/
+
+.restaurant {
+    margin: 20px;
+    background-color: #FFFFFF;
+    min-width: 500px;
+    min-height: 370px;
+    text-align: center;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    padding-bottom: -10px;
+}
+
+.restaurant h1 {
+    color: #A8241C;
+    font-family: Nunito, sans-serif;
+    font-size: 18px;
+    letter-spacing: 2px;
+    margin-top: 20px;
+    margin-bottom: 2px;
+}
+
+.restaurant button {
+    margin: auto;
+    margin-top: -10px;
+    margin-bottom: 30px;
+    border: 0;
+    width: 300px;
+    height: 50px;
+    font-size: 25px;
+    border-radius: 30px;
+    letter-spacing: 2px;
+    font-weight: 500;
+    font-family: Nunito, sans-serif;
+}
+
+#join {
+    background-color: #441400;
+    color: white;
+    }
+
+#sign-in {
+    background-color: #FFFFFF;
+    color: #441400;
+    margin-bottom: 35px;
+    outline: solid;    
+}
+
+.restaurant h2 {
+    color: #441400;
+    font-family: Oswald, sans-serif;
+    font-weight: 1000;
+    font-size: 40px;
+    margin-top: -13px;
+}
+
+.restaurant a {
+    text-decoration: none;
+    font-family: Nunito, sans-serif;
+    color: #A8642B;
+    font-weight: 500;
+    letter-spacing: 1px;
+    margin-bottom: 2px;
+}
+
+
+/*Squad Card*/
+
+.squad-card {
+    background-color: #1C1C1E;
+    display: flex;
+    padding: 30px;
+    border-radius: 40px;
+    max-width: 483px;
+}
+
+.right-section {
+    display: flex;
+    flex-direction: column;
+}
+
+.header {
+}
+
+.header svg,
+.header h1 {
+       display: inline-block;
+}
+
+.squad-card .right-section div div h1 {
+    color: #FCFCFC;
+    font-weight: 700;
+    font-size: 26px;
+    letter-spacing: .3px;
+    margin-right: 160px;
+}
+
+.team-icon-svg {
+    color: #FCFCFC;
+    height: 40px;
+    width: 40px;
+    stroke-width: 2.3;
+}
+
+.x-svg {
+    width: 40px;
+    height: 40px;
+    margin-bottom: -8px;
+}
+
+.right-section {
+    margin-left: 15px;
+    margin-top: -20px;
+}
+
+.squad-card .right-section div div,
+.squad-card .right-section div {
+    color: #8E8E90;
+}
+
+#card-text {
+    font-size: 20px;
+    margin-top: -10px;
+}
+
+hr {
+    width: 380px;
+    color: white;
+    border: none;
+    margin-top: -1px;
+    margin-left: -2px;
+    border-top: 1px solid white;
+    transform: scaleY(0.5);
+}
+
+#start {
+    color: #048FFF;
+    text-decoration: none;
+    font-size: 20px;
+    margin-top: 5px;
+    margin-bottom: -8px;
+}
