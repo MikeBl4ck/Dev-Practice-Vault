@@ -7,7 +7,6 @@
 }
 
 body {
-    background-color: rgb(255, 255, 255);
     min-height: 100vh;
     display: flex;
     flex-direction: column;
@@ -39,9 +38,11 @@ li:hover {
     background-color: #b42253;
     box-shadow: 0px 0px 5px rgb(253, 200, 11);
     font-weight: bold;
-    svg{
-        color: white;
-    }
+    cursor:default;
+}
+
+li:hover svg { 
+    color: white;
 }
 
 .hub-card {
@@ -50,10 +51,12 @@ li:hover {
     width: 100%;
     max-width: 400px;
     text-align: center;
+    align-items: center;
     gap: 8px;
     border: 5px solid #EF3459;
     border-radius: 20px;
     background-color: rgb(16, 15, 15);
+    padding: 20px;
 }
 
 h1 {
@@ -69,7 +72,7 @@ h2 {
 
 .microtext {
     color: #985818;
-    font-size: .5rem;
+    font-size: 0.6rem;
 }
 
 hr {
@@ -85,12 +88,6 @@ svg {
 
 .optionsvg {
     color: #1fdde7d9;
-}
-
-.hub-card{
-    padding: 20px;
-    display: flex;
-    align-items: center;
 }
 
 #logobox {
