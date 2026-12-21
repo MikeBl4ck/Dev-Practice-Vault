@@ -1,6 +1,6 @@
 @import url('https://googleapis.com');
 
-/*Color Control Dock*/
+/* Light Mode */
 :root {
 --bg-page:#e5e5ea;
 --btn-text:white;
@@ -15,13 +15,38 @@
 --signintxt:#441400;
 --restnt-h2:#441400;
 --restntlnk:#A8642B;
---squadbg:#1C1C1E;
---squadh1:#FCFCFC;
---teamiconsvg:#FCFCFC;
+--squadbg:#FCFCFC;
+--squadh1:#7b0ee0;
+--teamiconsvg:#1C1C1E;
 --squad-x-and-p:#8E8E90;
---hrborder:white;
+--hrborder:#1C1C1E;
 --getstarted:#048FFF;
 }
+
+
+/*Dark Mode*/
+#theme-toggle:checked ~ .page {
+--bg-page:#151515;
+--btn-text: #0c0c0e;
+--plus-sign: #0c0c0e;
+--vstr-btn: #fc8738;
+--deliv-btn: #73ff60;
+--restnt-bg: #000000;
+--restnt-h1:#3535e5;
+--joinnow-btn:#1c72db;
+--joinnowtxt:rgb(0, 0, 0);
+--signin-btn:#000000;
+--signintxt:#1c72db;
+--restnt-h2:#1c72db;
+--restntlnk:#902be3;
+--squadbg:#000000;
+--squadh1:#3bc11a;
+--teamiconsvg:#bebeca;
+--squad-x-and-p:#a3a3a6;
+--hrborder:#d6d6dc;
+--getstarted:#ff0482;
+}
+
 
 
 
@@ -31,19 +56,19 @@
 /*Project Background*/
 
 body {
-    background-color: var(--bg-page);
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    padding-top: 30px;
+  margin: 0;
 }
 
 .page {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    padding-bottom: 30px;
-    padding-top: 10px;
+  min-height: 100vh;
+  width: 100%;
+  background-color: var(--bg-page);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 30px;
+  padding-bottom: 30px;
+  transition: background-color 0.3s ease;
 }
 
 
