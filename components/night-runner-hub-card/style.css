@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Orbitron:wght@400..900&display=swap');
+
 * {
     box-sizing: border-box;
     margin: 0;
@@ -8,5 +10,88 @@ body {
     background-color: rgb(255, 255, 255);
     min-height: 100vh;
     display: flex;
+    flex-direction: column;
+    font-family: "JetBrains mono", monospace;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(0, 0, 0, 0.915);
+}
+
+ul {
+    list-style-type: none;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+li {
+    display: flex;
+    padding: .9em 2em;
+    border-radius: 20px;
+    gap: 20px;
+    border: solid 3px #b42253;
+    color: white;
+}
+
+.hub-card {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+    gap: 8px;
+    border: 5px solid #EF3459;
+    border-radius: 20px;
+    background-color: rgb(16, 15, 15);
+}
+
+h1 {
+    font-family: Orbitron, sans-serif;
+    color: white;
+}
+
+h2 {
+    margin-top: 10px;
+    font-size: 1rem;
+    color: #d58515;
+}
+
+.microtext {
+    color: #985818;
+    font-size: .5rem;
+}
+
+hr {
+    height: 4px;
+    width: 90px;
+    background-color:#EF3459;
+    border: none;
+}
+
+svg {
+    flex-shrink: 0;
+}
+
+.optionsvg {
+    color: #1fdde7d9;
+}
+
+.hub-card{
+    padding: 20px;
+    display: flex;
+    align-items: center;
+}
+
+#logobox {
+    background-color:#341220;
+    color: #EDB32D;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    width: 45px;
+    height: 45px;
+    border-radius: 10px;
+    border: 3px solid #EF3459;
 }
 
