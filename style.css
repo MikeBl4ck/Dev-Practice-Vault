@@ -22,7 +22,6 @@
   padding: 0;
 }
 
-/* <-----------------------------------------
 
 body {
   position: relative;
@@ -32,7 +31,7 @@ body {
   color: var(--text-dark);
   font-family: var(--font-sans);
 }
-
+/* <------------------------
 .hero-grid-bg {
   position: absolute;
   inset: -1.5rem -3rem; /* Slightly wider/taller than the hero area */
@@ -62,3 +61,130 @@ body {
   flex-direction: column;
   justify-content: space-between;
 }
+
+.hero-stage {
+    position: relative;
+    width: 100%;
+    padding-top: 0.5rem;
+}
+
+.hero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.logo-ring {
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+    border: 1px solid var(--border-subtle);
+    background: #ffffff;
+    display: grid;
+    place-items: center;
+    margin-bottom: 1.25rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+}
+
+.archive-pill {
+    display: inline-flex;
+    align-items: center;
+    gap 0.45rem;
+    padding: 0.35rem 0.85rem;
+    border-radius: 999px;
+    border: 1px solid var(--border-subtle);
+    background: #ffffff;
+    font-family: var(--font-mono);
+    font-size: 0.68rem;
+    letter-spacing: 0.08em;
+    color: var(--text-muted);
+    margin-bottom: 0.75rem;
+}
+
+.pill-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--accent-coral);
+}
+
+.hero-title {
+    font-size: clamp(2.75rem, 5.5vw, 4.25rem);
+    font-weight: 800;
+    letter-spacing: -0.04em;
+    line-height: 1.05;
+    color: var(--text-dark);
+}
+
+.title-dot {
+    color: var(--accent-coral);
+}
+
+.hero-subtitle {
+    max-width: 440px;
+    margin-top: 0.85rem;
+    font-size: 0.95rem;
+    line-height: 1.55;
+    color: var(--text-muted);
+}
+
+.hero-byline {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-top: 0.85rem;
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--text-dark);
+}
+
+.hero-byline::before,
+.hero-byline::after {
+    content: "";
+    width: 18px;
+    height: 1px;
+    background: #cccccc;
+}
+
+/* Floating Quoes */
+
+.quotes-container {
+    display: contents;
+}
+
+.quote-block {
+    position: absolute;
+    max-width: 215px;
+    padding-left: 0.85rem;
+    border-left: 2px solid var(--quote-accent);
+}
+
+.quote-archive {
+    --quote-accent: var(--accent-coral);
+    top: 24px;
+    left: 0;
+}
+
+.quote-practice {
+    --quote-accent: var(--accent-indigo);
+    top: 84px;
+    right: 0;
+}
+
+.quote-label {
+    display: block;
+    font-family: var(--font-mono);
+    font-size: 0.68rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    color: var(--text-dark);
+    margin-bottom: 0.4rem;
+}
+
+.quote-block p {
+    font-size: 0.78rem;
+    line-height: 1.5;
+    color: var(--text-muted);
+}
+
