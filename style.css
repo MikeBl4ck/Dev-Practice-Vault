@@ -1,0 +1,64 @@
+:root {
+  --bg-canvas: #fafafa;
+  --grid-line: rgba(0, 0, 0, 0.04);
+  --card-surface: #111111;
+  --text-dark: #141414;
+  --text-muted: #666666;
+  --border-subtle: #e5e5e5;
+
+  /* Four Portal Accent Colors */
+  --accent-coral: #ff6b6b;
+  --accent-gold: #feca57;
+  --accent-emerald: #1dd1a1;
+  --accent-indigo: #a29bfe;
+
+  --font-sans: 'Plus Jakarta Sans', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* <-----------------------------------------
+
+body {
+  position: relative;
+  overflow-x: hidden;
+  min-height: 100vh;
+  background-color: var(--bg-canvas);
+  color: var(--text-dark);
+  font-family: var(--font-sans);
+}
+
+.hero-grid-bg {
+  position: absolute;
+  inset: -1.5rem -3rem; /* Slightly wider/taller than the hero area */
+  z-index: -1;
+  pointer-events: none;
+
+  /* Draws the 32px faint graph-paper squares */
+  background-image:
+    linear-gradient(to right, rgba(0, 0, 0, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(0, 0, 0, 0.045) 1px, transparent 1px);
+  background-size: 32px 32px;
+  background-position: center top;
+
+  /* Fades the grid out softly toward all four edges */
+  -webkit-mask-image: radial-gradient(ellipse 65% 60% at 50% 45%, #000 35%, transparent 100%);
+  mask-image: radial-gradient(ellipse 65% 60% at 50% 45%, #000 35%, transparent 100%);
+}
+
+.vault-wrapper {
+  position: relative;
+  z-index: 1;
+  max-width: 1120px;
+  min-height: 100vh;
+  margin: 0 auto;
+  padding: 1.75rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
