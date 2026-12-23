@@ -31,7 +31,7 @@ body {
   color: var(--text-dark);
   font-family: var(--font-sans);
 }
-/* <------------------------
+
 .hero-grid-bg {
   position: absolute;
   inset: -1.5rem -3rem; /* Slightly wider/taller than the hero area */
@@ -90,7 +90,7 @@ body {
 .archive-pill {
     display: inline-flex;
     align-items: center;
-    gap 0.45rem;
+    gap: 0.45rem;
     padding: 0.35rem 0.85rem;
     border-radius: 999px;
     border: 1px solid var(--border-subtle);
@@ -309,5 +309,85 @@ body {
 
 .arrow {
     transition: transform 0.2s ease;
+}
+
+.margin-graphic {
+  position: absolute;
+  z-index: 0;
+  pointer-events: none;
+  opacity: 0.65;
+}
+
+.graphic-left {
+  left: 2rem;
+  top: 38%;
+}
+
+.graphic-right {
+  right: 2rem;
+  top: 44%;
+}
+
+.vault-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border-subtle);
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.08em;
+  color: var(--text-muted);
+}
+
+.footer-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.status-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--accent-emerald);
+}
+
+/* Breakpoint 1: Hide side wireframes before they collide with quotes */
+@media (max-width: 1320px) {
+  .margin-graphic {
+    display: none;
+  }
+}
+
+/* Breakpoint 2: Tablet & Mobile Quote Flow + 2x2 Portal Grid */
+@media (max-width: 960px) {
+  .quotes-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+    margin-top: 2rem;
+  }
+
+  .quote-block {
+    position: static;
+    max-width: 100%;
+  }
+
+  .portal-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Breakpoint 3: Narrow Phone Polish */
+@media (max-width: 480px) {
+  .portal-grid {
+    gap: 0.9rem;
+  }
+
+  .portal-card {
+    padding: 1.1rem;
+    min-height: 195px;
+  }
 }
 
