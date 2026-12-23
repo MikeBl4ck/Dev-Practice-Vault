@@ -16,23 +16,56 @@
     <body>
         <!------------- Decorative Margin Frames -------------->
 
-        <div class="margin-graphic graphic-left" aria-hidden="true">
-            <svg width="90" height="70" viewBox="0 0 90 70" fill="none" stroke="#c8c8c8" stroke-width="1.2">
-                <rect x="4" y="4" width="82" height="62" rx="6"/>
-                <line x1="4" y1="18" x2="86" y2="18"/>
-                <circle cx="12" cy="11" r="1.5" fill="#c8c8c8"/>
-                <circle cx="18" cy="11" r="1.5" fill="#c8c8c8"/>
-                <text x="45" y="47" text-anchor="middle" fill="#b8b8b8" stroke="none" font-family="monospace" font-size="14">&lt;/&gt;</text>
-            </svg>
-        </div>
+        <!-- Left Margin Schematic: Browser Window + Circuit Lines + Coral Accent -->
+<div class="margin-graphic graphic-left" aria-hidden="true">
+  <svg width="160" height="150" viewBox="0 0 160 150" fill="none">
+    <!-- Extending schematic guide lines -->
+    <path d="M18 12 H55 L70 27" stroke="#d4d4d4" stroke-width="1"/>
+    <path d="M126 88 H148 V122" stroke="#d4d4d4" stroke-width="1" stroke-dasharray="3 3"/>
+    <line x1="35" y1="95" x2="35" y2="132" stroke="#d4d4d4" stroke-width="1"/>
 
-        <div class="margin-graphic graphic-right" aria-hidden="true">
-            <svg width="80" height="80" viewBox="0 0 80 80" fill="none" stroke="#c8c8c8" stroke-width="1.2">
-                <polygon points="40,10 68,26 68,54 40,70 12,54 12,26"/>
-                <polyline points="12,26 40,42 68,26"/>
-                <line x1="40" y1="42" x2="40" y2="70"/>
-            </svg>
-        </div>
+    <!-- Crosshairs (+) -->
+    <path d="M22 115 H30 M26 111 V119" stroke="#bcbcbc" stroke-width="1"/>
+    <path d="M136 32 H144 M140 28 V36" stroke="#bcbcbc" stroke-width="1"/>
+
+    <!-- Main Wireframe Browser Window -->
+    <rect x="44" y="27" width="82" height="62" rx="6" fill="#fafafa" stroke="#c4c4c4" stroke-width="1.2"/>
+    <line x1="44" y1="41" x2="126" y2="41" stroke="#c4c4c4" stroke-width="1.2"/>
+    <circle cx="52" cy="34" r="1.5" fill="#ff6b6b"/>
+    <circle cx="58" cy="34" r="1.5" fill="#c4c4c4"/>
+    <circle cx="64" cy="34" r="1.5" fill="#c4c4c4"/>
+    <text x="85" y="70" text-anchor="middle" fill="#a8a8a8" font-family="monospace" font-size="14">&lt;/&gt;</text>
+
+    <!-- Accent Nodes -->
+    <circle cx="18" cy="12" r="2.5" fill="#ff6b6b"/>
+    <circle cx="148" cy="122" r="2.5" fill="#feca57"/>
+    <circle cx="35" cy="132" r="2" fill="#c4c4c4"/>
+  </svg>
+</div>
+
+<!-- Right Margin Schematic: Isometric Cube + Circuit Lines + Indigo/Emerald Accents -->
+<div class="margin-graphic graphic-right" aria-hidden="true">
+  <svg width="160" height="160" viewBox="0 0 160 160" fill="none">
+    <!-- Extending schematic guide lines -->
+    <path d="M108 54 H142 L152 44" stroke="#d4d4d4" stroke-width="1"/>
+    <path d="M52 96 H22 V130" stroke="#d4d4d4" stroke-width="1" stroke-dasharray="3 3"/>
+    <line x1="80" y1="112" x2="80" y2="144" stroke="#d4d4d4" stroke-width="1"/>
+
+    <!-- Crosshairs (+) -->
+    <path d="M132 108 H140 M136 104 V112" stroke="#bcbcbc" stroke-width="1"/>
+    <path d="M26 36 H34 M30 32 V40" stroke="#bcbcbc" stroke-width="1"/>
+
+    <!-- Isometric 3D Cube -->
+    <polygon points="80,42 108,58 108,86 80,102 52,86 52,58" fill="#fafafa" stroke="#c4c4c4" stroke-width="1.2"/>
+    <polyline points="52,58 80,74 108,58" stroke="#c4c4c4" stroke-width="1.2"/>
+    <line x1="80" y1="74" x2="80" y2="102" stroke="#c4c4c4" stroke-width="1.2"/>
+
+    <!-- Accent Nodes -->
+    <circle cx="152" cy="44" r="2.5" fill="#a29bfe"/>
+    <circle cx="22" cy="130" r="2.5" fill="#1dd1a1"/>
+    <circle cx="80" cy="144" r="2" fill="#c4c4c4"/>
+  </svg>
+</div>
 
         <div class="vault-wrapper">
 
